@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@betahuhn/eslint-config-node": "^0.1.1",
-    "eslint": "^7.13.0",
+    "eslint": "^7.32.0",
     "vercel": "^19.1.1"
   }
 }
